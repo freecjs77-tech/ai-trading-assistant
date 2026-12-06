@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T12:14:28.433722+09:00",
+  "updated_at": "2026-12-06T11:54:10.684386+09:00",
   "master_switch": {
     "qqq_price": 654.41,
     "qqq_ma200": 684.33,
@@ -13,7 +13,7 @@
     "vix": 21.67,
     "vix_tier": "elevated",
     "treasury_30y": 5.378,
-    "usdkrw": 1316.39
+    "usdkrw": 1322.7
   },
   "tickers": {
     "VOO": {
