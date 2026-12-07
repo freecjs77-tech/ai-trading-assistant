@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T11:54:10.684386+09:00",
+  "updated_at": "2026-12-07T11:57:15.978716+09:00",
   "master_switch": {
     "qqq_price": 654.41,
     "qqq_ma200": 684.33,
@@ -13,7 +13,7 @@
     "vix": 21.67,
     "vix_tier": "elevated",
     "treasury_30y": 5.378,
-    "usdkrw": 1322.7
+    "usdkrw": 1315.9
   },
   "tickers": {
     "VOO": {
@@ -179,7 +179,7 @@
       "macd_hist_trend": "mixed",
       "bb_upper": 58.651,
       "bb_lower": 54.889,
-      "adx": 24.3159,
+      "adx": 24.3161,
       "volume": 4202000,
       "volume_avg20": 5527025,
       "volume_ratio": 0.76,
